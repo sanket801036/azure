@@ -1,0 +1,14 @@
+[project]
+name = "foundry-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-ai-projects>=2.6.0",
+    "dotenv>=0.9.9",
+    "langchain>=1.4.0",
+    "langchain-azure-ai>=1.2.9",
+    "langchain-openai>=1.6.2",
+    "openai>=3.13.0",
+]
